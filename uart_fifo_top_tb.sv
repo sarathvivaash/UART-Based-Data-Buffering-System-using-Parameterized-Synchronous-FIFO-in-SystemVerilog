@@ -75,27 +75,29 @@ module uart_fifo_top_tb;
     read_enable = 0;
     @(posedge clk);
     $display("Read Data = %h", data_out);
+    repeat(50) @(posedge clk);
     
     read_enable = 1;
     @(posedge clk);
     read_enable = 0;
     @(posedge clk);
     $display("Read Data = %h", data_out);
+    repeat(50) @(posedge clk);
     
     read_enable = 1;
     @(posedge clk);
     read_enable = 0;
     @(posedge clk);
     $display("Read Data = %h", data_out);
+    repeat(50) @(posedge clk);
     
     read_enable = 1;
     @(posedge clk);
     read_enable = 0;
     @(posedge clk);
     $display("Read Data = %h", data_out);
+    repeat(50) @(posedge clk);
     
-    
-    #1000;
     $finish;
    end 
 endmodule
